@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 Befikr: private, local-first Todoist replacement. Type a task in plain English, get a reliable phone reminder. No server; no third party holds data. Android first, then Windows/Linux.
 
